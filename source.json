@@ -4,8 +4,13 @@
   "version": "v1.8.0",
   "commit_sha": "33132605fdcdd67e7cf8eaa0524fb7145c37e7b1",
   "url": "https://github.com/Scalr/scalr-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/Scalr/scalr-action/v1.8.0/sha256-5528891e8e6016ad13167cabda6b15e18b6e0371251de13d5a65e5b18c33a37b.tar.gz",
+    "sha256": "5528891e8e6016ad13167cabda6b15e18b6e0371251de13d5a65e5b18c33a37b",
+    "size_bytes": 471626
+  }
 }
